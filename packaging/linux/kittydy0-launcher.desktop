@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=KittyDy0 Launcher
+Comment=Launcher Minecraft của KittyDy0 Network
+Exec=kittydy0-launcher
+Icon=kittydy0-launcher
+Terminal=true
+Categories=Game;
+StartupWMClass=kittydy0

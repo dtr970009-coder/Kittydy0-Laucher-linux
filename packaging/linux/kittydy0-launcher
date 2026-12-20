@@ -1,0 +1,13 @@
+#!/bin/bash
+# Trình mở nhanh KittyDy0 Launcher trong terminal (bản Linux giai đoạn 1: dòng lệnh).
+BIN="$(dirname "$(readlink -f "$0")")/kittydy0"
+[ -x "$BIN" ] || BIN="$(command -v kittydy0)"
+echo "=== KittyDy0 Launcher ==="
+"$BIN" info
+echo
+read -r -p "Phiên bản Minecraft (vd 1.21.1, Enter để xem danh sách): " VER
+if [ -z "$VER" ]; then "$BIN" versions; read -r -p "Nhập phiên bản: " VER; fi
+read -r -p "Tên người chơi [Player]: " NAME
+read -r -p "RAM MB [4096]: " RAM
+"$BIN" play "$VER" "${NAME:-Player}" --ram "${RAM:-4096}"
+echo; read -r -p "Nhấn Enter để đóng..." _
