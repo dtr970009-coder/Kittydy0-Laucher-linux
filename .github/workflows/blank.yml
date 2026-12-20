@@ -2,7 +2,7 @@ name: Build Linux (.deb + .AppImage)
 
 on:
   push:
-    branches: [ "main" ]
+    branches: [ "main", "feature/linux-avalonia-port" ]
   workflow_dispatch:
 
 jobs:
